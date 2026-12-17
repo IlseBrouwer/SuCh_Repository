@@ -10,6 +10,8 @@ Created on Wed Dec 16 14:57:55 2026
 
 #%% Create basic oval and rectangular shapes
 # https://www.youtube.com/watch?v=5qXZqxmHty0&t=138s
+# Create clickable boxes
+# https://www.w3schools.com/tags/ev_onclick.asp
 
 html_template = """
 <!DOCTYPE html>
@@ -89,7 +91,7 @@ html_template = """
 </head>
 <body>
 
-<h1>DWA Framework</h1>
+<h1>Framework</h1>
 <p>Time dependent version</p>
 
 <div class="oval so">SO</div>
@@ -102,10 +104,7 @@ html_template = """
 <div class="rectangle uncertainty">Uncertainty</div>
 <div class="rectangle financial">Financial</div>
 
-# https://www.w3schools.com/tags/ev_onclick.asp
-#
 <button class="box" style="left: 220px; top: 180px;" onclick="alert('De opdrachtgever heeft nog geen concrete duurzaamheidsdoelen geformuleerd.')">Low client ambition</button>
-<div class="box" style="left: 220px; top: 180px;">Low client ambition</div>
 <div class="box" style="left: 260px; top: 180px;">Risk averse client</div>
 <div class="box" style="left: 300px; top: 180px;">Consultant waiting for client demand</div>
 <div class="box" style="left: 340px; top: 180px;">Lack of shared project vision</div>
