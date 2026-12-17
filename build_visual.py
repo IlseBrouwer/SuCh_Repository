@@ -104,7 +104,7 @@ html_template = """
 <div class="rectangle uncertainty">Uncertainty</div>
 <div class="rectangle financial">Financial</div>
 
-<button class="box" style="left: 220px; top: 180px;" onclick="alert('De opdrachtgever heeft nog geen concrete duurzaamheidsdoelen geformuleerd.')">Low client ambition</button>
+<button class="box" style="left: 220px; top: 180px;" onclick="alert('This box contains an explanation of the problem, a potential solution, a possible internal routing, and a potential link to the CLD.')">Low client ambition</button>
 <div class="box" style="left: 260px; top: 180px;">Risk averse client</div>
 <div class="box" style="left: 300px; top: 180px;">Consultant waiting for client demand</div>
 <div class="box" style="left: 340px; top: 180px;">Lack of shared project vision</div>
